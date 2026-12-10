@@ -148,6 +148,9 @@ have to browse registries or guess at names.
 }
 ```
 
+> **Note:** `hints` and `resolve` are in 0.2.8, which is not on npm yet.
+> `npx matchcn` currently installs 0.2.7. See the [changelog](CHANGELOG.md).
+
 **Fastest path (local mode):** write the brief in English, pass `hints`,
 and set `resolve: "caller"`. matchcn then makes no model calls at all:
 ranking is local and deterministic (about 80 ms warm on the full
